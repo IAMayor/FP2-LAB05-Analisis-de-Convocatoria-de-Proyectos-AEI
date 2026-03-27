@@ -4,6 +4,8 @@
 
 ## 🚀 Características
 * La estructura está diseñada exactamente como pedía el boletín: 'Laboratorio 5.pdf'
+* Ejecutar con `principal.py` es lo mínimo pedido
+* Ejecutar con `main_gui.py` para hacerlo con interfaz de ventana.
 
 ### 1. Jerarquía de herencia de la clase Proyecto
 
@@ -65,4 +67,4 @@ Pasos para configurar el entorno:
 
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com
+   git clone https//github.com/IAMayor/FP2-LAB05-Analisis-de-Convocatoria-de-Proyectos-AEI.git
